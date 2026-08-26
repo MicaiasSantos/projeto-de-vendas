@@ -119,12 +119,12 @@ body{
 
 .card img{
 
-    max-width:100%;
+    max-width:90%;
     height:auto;
     object-fit:cover;
     margin:0 auto;
     margin-top:20px;
-
+    border-radius:3px;
 }
 
 .info{
@@ -163,7 +163,7 @@ body{
     padding:10px 20px;
     text-decoration:none;
     border-radius:6px;
-
+    border:none;
 }
 
 .botao:hover{
